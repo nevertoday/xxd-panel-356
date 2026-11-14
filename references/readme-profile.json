@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 356｜Giant Face Peek: keeps the photo and rebuilds its most recognisable subject as a giant soft-edged colour mass peeking over the horizon — only the crown and the upper face or upper body showing above distant mountains, the body hidden behind the line, eyes as dark ovals in white circles, no contour lines, colour dissolving where shapes meet as if through thin mist, a few rice-grain people busy on a wide empty plane, one hue family from the photo with the face as the single opposite warm or cool colour, and one short bold white sans-serif line of the giant's quiet, slightly questioning thought set above the mountains. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-356 or asks for a giant face peeking over the horizon, a soft-edged flat-colour poster or a misty horizon illustration from a photo.",
+  "short_description": "巨脸偷看：把照片主体放大成从地平线后探出上半张脸的柔边巨物，前景只留米粒小人",
+  "zh-CN": {
+    "name": "巨脸偷看",
+    "tagline": "把照片主体放大成地平线后探出的巨脸，前景只留几个米粒小人。",
+    "look": "照片里最认得出的主体被放大到盖过远山，只从地平线后露出头顶和上半张脸或上半身，身体藏在后面；人物、动物、建筑和器物收成几块圆润的大形，眼睛是白圈里的深色椭圆，神情说不清是好奇还是担心，所有形都没有轮廓线，颜色只在相接处慢慢化开，块面内部均匀，像隔着薄雾。画面由横向色带铺满：上面窄窄一条天空，接着远山剪影，下面大半是空空的平面，露出的部分在中上方，头顶留一点空，平面上散落几个米粒大小的人，各自做事，没注意到背后的注视。配色只留一种从照片里提出的色相，从最浅的平面到最深的远山拉开明度，脸是唯一一块冷暖相反的柔和颜色，天空用更亮的同侧颜色呼应。远山上方有一句很小的粗白无衬线字，两端对齐、词间空当不等，字色取画面最浅的光色，语气安静并带一点疑问，像巨物此刻的一句心声，不写出画里东西的名字。",
+    "traits": [
+      "地平线后探出的巨脸",
+      "柔边平涂色块",
+      "米粒大小的前景人",
+      "单一色相家族",
+      "横向色带满版",
+      "粗白无衬线短句"
+    ],
+    "good": [
+      "轮廓清楚的单个主体：一张脸、一只猫、一栋房子、一辆车",
+      "带一点动作或情绪的照片：回头的人、蹲着的动物、望向远处的孩子",
+      "构图差、背景乱或主体很小的照片，会被放大成地平线后的巨脸",
+      "有一件最突出东西的场景，其余可以不画"
+    ],
+    "poor": [
+      "好几个主体同样重要、分不出该放大谁的照片",
+      "想让巨物完整站在画面里，或和前景的人一样大",
+      "想要清晰轮廓线、细腻写实，或把前景堆满人和东西",
+      "需要多种颜色并列保留的照片"
+    ]
+  },
+  "en": {
+    "name": "Giant Face Peek",
+    "tagline": "Enlarges the subject into a giant face peeking over the horizon, with a few rice-grain people below.",
+    "look": "The most recognisable subject is enlarged until it covers the distant mountains, with only the crown and the upper half of the face, or the upper body, peeking over the horizon and the rest hidden behind it. People, animals, buildings and objects become a few rounded masses, the eyes dark ovals inside white circles, the expression unclear between curiosity and worry; there are no contour lines, and colour dissolves only where shapes meet, even inside each block, as if seen through thin mist. Horizontal bands fill the frame: a narrow strip of sky, mountain silhouettes, then an empty plane taking most of the picture, the visible part in the upper middle with a little space above the head, and a few rice-grain people scattered on the plane, each busy and unaware of the gaze behind them. One hue family taken from the photo runs from the lightest plane to the darkest mountains, the face the only soft colour of the opposite temperature and the sky a brighter colour on that same side, and above the mountains sits one very small line of bold white sans-serif, ends aligned with uneven gaps, in the lightest light of the picture, quiet and slightly questioning, the giant's thought at this moment, without naming what is drawn.",
+    "traits": [
+      "Giant face peeking over the horizon",
+      "Soft-edged flat colour",
+      "Rice-grain people in the foreground",
+      "One hue family",
+      "Horizontal colour bands",
+      "Short bold white sans-serif line"
+    ],
+    "good": [
+      "One subject with a clear outline: a face, a cat, a house, a car",
+      "A small action or mood: someone turning back, an animal crouched, a child looking into the distance",
+      "Photos with weak composition, a messy background or a tiny subject, which become a giant face behind the horizon",
+      "A scene with one standout thing; the rest can be left out"
+    ],
+    "poor": [
+      "Photos where several subjects matter equally and none should be the only giant",
+      "Requests for the giant standing whole in the frame, or the same size as the people in front",
+      "Requests for crisp outlines, fine realism, or a foreground full of people and things",
+      "Photos that need many hues kept side by side"
+    ]
+  },
+  "ja": {
+    "name": "地平線からのぞく巨顔",
+    "tagline": "写真の主役を地平線の向こうからのぞく巨顔に拡大し、手前には米粒ほどの人だけを残します。",
+    "look": "写真でいちばん見分けのつく主役を遠山を覆うほど大きくし、頭のてっぺんと顔の上半分、または上半身だけを地平線の向こうからのぞかせ、体は線の後ろに隠します。人、動物、建物、器物は丸みのある大きな塊いくつかにまとめ、目は白い円の中の暗い楕円だけで、表情は好奇心なのか心配なのかはっきりせず、輪郭線はなく、色は形と形が接するところだけでゆっくりにじみ、面の内側は均一で、薄い霧ごしに見ているようです。画面は横の色帯で埋まり、上は細い空、その下に遠山のシルエット、下の大半は何もない平面で、見える部分は中ほど上、頭上に少し空きがあり、平面には米粒ほどに小さい人が数人散らばってそれぞれ用事をし、背後の視線に気づいていません。色は写真の気分を担う色から取った一つの色相で、いちばん明るい平面からいちばん暗い遠山まで明度を開き、顔だけが寒暖の反対側のやわらかい色、空はその側のより鮮やかな色で応え、遠山の上には主体よりずっと小さい太い白いサンセリフの短い一文が、両端を揃えて語間を不揃いに置き、字色は画面でいちばん明るい光の色、口調は静かで少し疑問を含み、巨物のいまの心の声で、描かれたものの名前は書きません。",
+    "traits": [
+      "地平線からのぞく巨顔",
+      "柔らかくにじむ平塗り",
+      "米粒ほどの手前の人",
+      "一つの色相",
+      "横方向の色帯",
+      "太い白いサンセリフの短文"
+    ],
+    "good": [
+      "輪郭がはっきりした一つの主役：顔、猫、家、車",
+      "小さな動作や気分がある写真：振り返る人、しゃがむ動物、遠くを見る子ども",
+      "構図が弱い、背景が散らかっている、主役が小さい写真（地平線の向こうの巨顔に拡大します）",
+      "いちばん目立つものが一つある風景（残りは描かなくてよい）"
+    ],
+    "poor": [
+      "同じくらい大事な主役がいくつもあり、どれを大きくするか決められない写真",
+      "巨物を画面の中に全身で立たせたい、手前の人と同じ大きさにしたい場合",
+      "はっきりした輪郭線、細かな写実、手前を人や物で埋めたい場合",
+      "いくつもの色相を並べて残したい写真"
+    ]
+  },
+  "ko": {
+    "name": "거대 얼굴 엿보기",
+    "tagline": "사진 속 주인공을 지평선 너머로 얼굴을 내민 거인으로 키우고, 앞에는 쌀알만 한 사람만 남깁니다.",
+    "look": "사진에서 가장 알아보기 쉬운 주인공을 먼 산보다 크게 키워, 정수리와 얼굴 위쪽 또는 상반신만 지평선 너머로 내밀고 몸은 선 뒤에 숨깁니다. 사람, 동물, 건물, 물건은 둥근 큰 덩어리 몇 개로 모으고, 눈은 흰 원 안의 어두운 타원뿐이며, 표정은 호기심인지 걱정인지 분명하지 않고, 윤곽선은 없으며, 색은 형태가 만나는 곳에서만 천천히 번지고 면 안은 고르며, 얇은 안개 너머로 보는 듯합니다. 화면은 가로 색띠로 채워져 위는 좁은 하늘, 이어서 먼 산 실루엣, 아래 대부분은 빈 평면이고, 드러난 부분은 중간 위쪽에 있으며 머리 위에 조금 비우고, 평면에는 쌀알만 한 사람 몇이 흩어져 각자 일을 하며 뒤의 시선을 알아채지 못합니다. 색은 사진의 기분을 담은 색에서 뽑은 한 가지 색상으로, 가장 밝은 평면에서 가장 어두운 먼 산까지 명도를 벌리고, 얼굴만 냉온이 반대인 부드러운 색이며 하늘은 그 쪽의 더 선명한 색으로 받고, 먼 산 위에는 주인공보다 훨씬 작은 굵은 흰 산세리프 한 줄이 양쪽 끝을 맞추고 낱말 사이를 고르지 않게 벌어져, 화면에서 가장 밝은 빛의 색으로, 조용하고 조금 의문이 담긴 말투로, 거인이 지금 품은 한마디이며 그림 속 것의 이름은 쓰지 않습니다.",
+    "traits": [
+      "지평선 너머로 내민 거대 얼굴",
+      "가장자리가 번진 평칠",
+      "쌀알만 한 앞쪽 사람",
+      "한 가지 색상",
+      "가로 색띠",
+      "굵은 흰 산세리프 짧은 문장"
+    ],
+    "good": [
+      "윤곽이 분명한 하나의 주인공: 얼굴, 고양이, 집, 자동차",
+      "작은 동작이나 기분이 있는 사진: 돌아보는 사람, 웅크린 동물, 멀리 보는 아이",
+      "구도가 약하거나 배경이 어수선하거나 주인공이 작은 사진(지평선 뒤의 거대 얼굴로 키웁니다)",
+      "가장 두드러진 것이 하나인 장면(나머지는 그리지 않아도 됩니다)"
+    ],
+    "poor": [
+      "똑같이 중요한 주인공이 여럿이라 누구를 키울지 나뉘지 않는 사진",
+      "거인을 화면 안에 온몸으로 세우거나 앞의 사람과 같은 크기로 두고 싶은 경우",
+      "또렷한 윤곽선, 섬세한 사실 묘사, 또는 앞을 사람과 물건으로 채우고 싶은 경우",
+      "여러 색상을 나란히 남겨야 하는 사진"
+    ]
+  },
+  "ar": {
+    "name": "وجه عملاق يختلس النظر",
+    "tagline": "يكبّر عنصر الصورة إلى وجه عملاق يطلّ من خلف الأفق، مع بضعة أشخاص بحجم حبّات الأرز في المقدّمة.",
+    "look": "يُكبَّر أوضح عنصر في الصورة حتى يعلو على الجبال البعيدة، فلا يظهر من خلف الأفق إلا أعلى الرأس ونصف الوجه العلوي أو النصف العلوي من الجسم، ويبقى الجسم مخفيًا خلف الخط. يصير الناس والحيوانات والمباني والأشياء كتلًا قليلة مدوّرة يمكن التعرّف إليها، والعينان شكلان بيضويّان داكنان داخل دائرتين بيضاوين، والتعبير بين الفضول والقلق؛ لا خطوط محيط، واللون ينحلّ فقط حيث تلتقي الأشكال، وداخل كل مساحة يبقى متجانسًا، كأن النظر عبر ضباب خفيف. تملأ الصورة أشرطة لونية أفقية: شريط ضيّق من السماء، ثم ظلال جبال بعيدة، ثم سطح فارغ يحتل معظم المساحة، والجزء الظاهر في الوسط العلوي مع فراغ صغير فوق الرأس، وعلى السطح بضعة أشخاص بحجم حبّات الأرز، كل منهم منشغل ولم ينتبه إلى النظرة خلفه. اللون عائلة صبغة واحدة مأخوذة من اللون الذي يحمل مزاج الصورة، تتدرّج قيمته من أفتح السطح إلى أغمق الجبال، والوجه وحده بلون هادئ من الدفء أو البرودة المعاكسة، والسماء بلون أسطع من الجانب نفسه، وفوق الجبال جملة قصيرة جدًا بخط أبيض عريض غير مذيل، طرفاها متقابلان والفجوات بين الكلمات غير متساوية، بلون أفتح ضوء في الصورة، بنبرة هادئة وفيها شيء من السؤال، كخاطر هذا العملاق الآن، من غير تسمية ما في الرسم.",
+    "traits": [
+      "وجه عملاق يطلّ من خلف الأفق",
+      "مساحات مسطّحة بحواف ذائبة",
+      "أشخاص بحجم حبّات الأرز",
+      "عائلة صبغة واحدة",
+      "أشرطة لونية أفقية",
+      "جملة قصيرة بيضاء عريضة"
+    ],
+    "good": [
+      "عنصر واحد بحدّ واضح: وجه، قطّة، بيت، سيّارة",
+      "صورة فيها حركة صغيرة أو مزاج: شخص يلتفت، حيوان جالس، طفل ينظر إلى البعيد",
+      "صور ضعيفة التكوين أو بخلفية مزدحمة أو بعنصر صغير، تصير وجهًا عملاقًا خلف الأفق",
+      "مشهد فيه شيء واحد بارز، والباقي يمكن تركه"
+    ],
+    "poor": [
+      "صور تتساوى فيها أهمّية عدّة عناصر ولا يُعرف أيّها يُكبَّر",
+      "طلب وقوف العملاق كاملًا داخل الإطار، أو بحجم الأشخاص في المقدّمة",
+      "طلب خطوط محيط حادّة، أو واقعية دقيقة، أو مقدّمة مليئة بالناس والأشياء",
+      "صور تحتاج إلى إبقاء عدّة أصباغ جنبًا إلى جنب"
+    ]
+  }
+}
