@@ -83,35 +83,40 @@ npx skills add https://github.com/nevertoday/xxd-panel-356 --skill xxd-panel-356
 </table>
 
 <details>
-<summary>さらに 13 枚を見る</summary>
+<summary>さらに 16 枚を見る</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 356 · 05 · 蓮の葉のカエル"><br><sub>05 · 蓮の葉のカエル</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 356 · 06 · 丸く眠る茶トラ"><br><sub>06 · 丸く眠る茶トラ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 356 · 05 · 熱気球"><br><sub>05 · 熱気球</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 356 · 06 · 蓮の葉のカエル"><br><sub>06 · 蓮の葉のカエル</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 356 · 07 · 砂浜のカメ"><br><sub>07 · 砂浜のカメ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 356 · 08 · 草原の昼寝"><br><sub>08 · 草原の昼寝</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 356 · 07 · 丸く眠る茶トラ"><br><sub>07 · 丸く眠る茶トラ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 356 · 08 · 砂浜のカメ"><br><sub>08 · 砂浜のカメ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 356 · 09 · 湖のカヤック"><br><sub>09 · 湖のカヤック</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 356 · 10 · 銅のやかん"><br><sub>10 · 銅のやかん</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 356 · 09 · 草原の昼寝"><br><sub>09 · 草原の昼寝</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 356 · 10 · 湖のカヤック"><br><sub>10 · 湖のカヤック</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 356 · 11 · 古い自転車"><br><sub>11 · 古い自転車</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 356 · 12 · 白い帆船"><br><sub>12 · 白い帆船</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 356 · 11 · 銅のやかん"><br><sub>11 · 銅のやかん</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 356 · 12 · 古い自転車"><br><sub>12 · 古い自転車</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 356 · 13 · 畑のカボチャ"><br><sub>13 · 畑のカボチャ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 356 · 14 · 荒野のロバ"><br><sub>14 · 荒野のロバ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 356 · 13 · 白い帆船"><br><sub>13 · 白い帆船</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 356 · 14 · 小さなリンゴ"><br><sub>14 · 小さなリンゴ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 356 · 15 · 荒野の一本木"><br><sub>15 · 荒野の一本木</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 356 · 16 · キャンバスのテント"><br><sub>16 · キャンバスのテント</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 356 · 15 · 畑のカボチャ"><br><sub>15 · 畑のカボチャ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 356 · 16 · 荒野のロバ"><br><sub>16 · 荒野のロバ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 356 · 17 · 農場の風車"><br><sub>17 · 農場の風車</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 356 · 17 · 草原の子鹿"><br><sub>17 · 草原の子鹿</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 356 · 18 · 荒野の一本木"><br><sub>18 · 荒野の一本木</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 356 · 19 · キャンバスのテント"><br><sub>19 · キャンバスのテント</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 356 · 20 · 農場の風車"><br><sub>20 · 農場の風車</sub></td>
   </tr>
 </table>
 
@@ -121,45 +126,50 @@ npx skills add https://github.com/nevertoday/xxd-panel-356 --skill xxd-panel-356
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 356 · 18 · レインコートの子供"><br><sub>18 · レインコートの子供</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 356 · 19 · 畑の農夫"><br><sub>19 · 畑の農夫</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 356 · 21 · レインコートの子供"><br><sub>21 · レインコートの子供</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 356 · 22 · 畑の農夫"><br><sub>22 · 畑の農夫</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 356 · 20 · 後ろ姿のハイカー"><br><sub>20 · 後ろ姿のハイカー</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 356 · 21 · 草地の白いアヒル"><br><sub>21 · 草地の白いアヒル</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 356 · 23 · 後ろ姿のハイカー"><br><sub>23 · 後ろ姿のハイカー</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 356 · 24 · 草地の白いアヒル"><br><sub>24 · 草地の白いアヒル</sub></td>
   </tr>
 </table>
 
 <details>
-<summary>さらに 13 枚を見る</summary>
+<summary>さらに 16 枚を見る</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 356 · 22 · 花に水をやる人"><br><sub>22 · 花に水をやる人</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 356 · 23 · 立つペンギン"><br><sub>23 · 立つペンギン</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 356 · 25 · 花に水をやる人"><br><sub>25 · 花に水をやる人</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 356 · 26 · 一頭の馬"><br><sub>26 · 一頭の馬</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 356 · 24 · キリン"><br><sub>24 · キリン</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 356 · 25 · 枝のフクロウ"><br><sub>25 · 枝のフクロウ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 356 · 27 · 立つペンギン"><br><sub>27 · 立つペンギン</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 356 · 28 · キリン"><br><sub>28 · キリン</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 356 · 26 · 黒ウサギ"><br><sub>26 · 黒ウサギ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 356 · 27 · 立つミーアキャット"><br><sub>27 · 立つミーアキャット</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 356 · 29 · 枝のフクロウ"><br><sub>29 · 枝のフクロウ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 356 · 30 · 黒ウサギ"><br><sub>30 · 黒ウサギ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 356 · 28 · 木の上のコアラ"><br><sub>28 · 木の上のコアラ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 356 · 29 · とまるオウム"><br><sub>29 · とまるオウム</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 356 · 31 · 立つミーアキャット"><br><sub>31 · 立つミーアキャット</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 356 · 32 · 木の上のコアラ"><br><sub>32 · 木の上のコアラ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 356 · 30 · ヒマワリ一輪"><br><sub>30 · ヒマワリ一輪</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 356 · 31 · 一本だけのヤシの木"><br><sub>31 · 一本だけのヤシの木</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 356 · 33 · とまるオウム"><br><sub>33 · とまるオウム</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 356 · 34 · ヒマワリ一輪"><br><sub>34 · ヒマワリ一輪</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 356 · 32 · 丸ごとのパイナップル"><br><sub>32 · 丸ごとのパイナップル</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 356 · 33 · アイスクリームサンデー"><br><sub>33 · アイスクリームサンデー</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 356 · 35 · 一本だけのヤシの木"><br><sub>35 · 一本だけのヤシの木</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 356 · 36 · 丸ごとのパイナップル"><br><sub>36 · 丸ごとのパイナップル</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 356 · 34 · 海辺の灯台"><br><sub>34 · 海辺の灯台</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 356 · 37 · アイスクリームサンデー"><br><sub>37 · アイスクリームサンデー</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 356 · 38 · 鉢植えのサボテン"><br><sub>38 · 鉢植えのサボテン</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 356 · 39 · 海岸の灯台"><br><sub>39 · 海岸の灯台</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 356 · 40 · 海辺の灯台"><br><sub>40 · 海辺の灯台</sub></td>
   </tr>
 </table>
 

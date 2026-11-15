@@ -53,6 +53,18 @@
     },
     {
       "file": "assets/examples/sample-05.png",
+      "sha256": "fe6e06cba34657b82e7770e356bb6595eebbe41aa4159ca7e244c79a04a94fd2",
+      "width": 1152,
+      "height": 1536,
+      "mode": "top-bottom",
+      "source_sha256": "ec5c830b514cdf0c9fc338e6e8db8a24138a8e58c9164cb001ab719e59f997e9",
+      "subject": "热气球",
+      "unsplash_id": "photo-1452711932549-e7ea7f129399",
+      "text_locale": "ar",
+      "visual_review": "passed"
+    },
+    {
+      "file": "assets/examples/sample-06.png",
       "sha256": "decf6f591a2407f67cc9f7298f78067eec68c2386132eeb9f85dbd2fae6841cc",
       "width": 1152,
       "height": 1536,
@@ -64,7 +76,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-06.png",
+      "file": "assets/examples/sample-07.png",
       "sha256": "79f2d283eabe598f59cd2c85cab8b40bf3089b872b883f392753059610406ef9",
       "width": 1152,
       "height": 1536,
@@ -76,7 +88,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-07.png",
+      "file": "assets/examples/sample-08.png",
       "sha256": "9a730f30c10b64adfc1f692940a3b52ab9144399a55be9e2c12810cb89a425fd",
       "width": 1152,
       "height": 1536,
@@ -88,7 +100,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-08.png",
+      "file": "assets/examples/sample-09.png",
       "sha256": "7e8d81899db6cd897a6fb50c1ec252ab8732eacb45ee6291ad1473c8ab1e032a",
       "width": 1152,
       "height": 1536,
@@ -100,7 +112,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-09.png",
+      "file": "assets/examples/sample-10.png",
       "sha256": "8cb79c2ac0fbdc37da1682532d3182983c611379e27ea5cd018d2843aef2748d",
       "width": 1152,
       "height": 1536,
@@ -112,7 +124,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-10.png",
+      "file": "assets/examples/sample-11.png",
       "sha256": "ce420b0bc6650cb05b122c915f8e0f4b885b6b301147a87a8b0aba4dee4a6867",
       "width": 1152,
       "height": 1536,
@@ -124,7 +136,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-11.png",
+      "file": "assets/examples/sample-12.png",
       "sha256": "f66ce2ddedc595af99df7c9d06b01fbb69b55d1c0d7759bbdbf2684af394e75f",
       "width": 1152,
       "height": 1536,
@@ -136,7 +148,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-12.png",
+      "file": "assets/examples/sample-13.png",
       "sha256": "ea5b0602d26659a6b4fc25426cfdc75b181fd692b75fea739f7979f6a44dd959",
       "width": 1152,
       "height": 1536,
@@ -148,7 +160,19 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-13.png",
+      "file": "assets/examples/sample-14.png",
+      "sha256": "414b10d1f683469ad1f6dfbe20f966462a01129b59cf8bb65fc75984dacad4af",
+      "width": 1152,
+      "height": 1536,
+      "mode": "top-bottom",
+      "source_sha256": "ec5c830b514cdf0c9fc338e6e8db8a24138a8e58c9164cb001ab719e59f997e9",
+      "subject": "小苹果",
+      "unsplash_id": "photo-1640039269847-f462c3406c8b",
+      "text_locale": "ko-KR",
+      "visual_review": "passed"
+    },
+    {
+      "file": "assets/examples/sample-15.png",
       "sha256": "1ae4db3c9b329152bdf0fd6ef4f299f389582c2b79d50e18153e64332974134d",
       "width": 1152,
       "height": 1536,
@@ -160,7 +184,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-14.png",
+      "file": "assets/examples/sample-16.png",
       "sha256": "9549aa070c57b04c0da8d2901cb108252d5b4cc2d14945db961e9b1a188c7d77",
       "width": 1152,
       "height": 1536,
@@ -172,7 +196,19 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-15.png",
+      "file": "assets/examples/sample-17.png",
+      "sha256": "10f3e9bbe3d72b260845352f87794dceb75152d3be83f49bbbd66d3113e38743",
+      "width": 1152,
+      "height": 1536,
+      "mode": "top-bottom",
+      "source_sha256": "ec5c830b514cdf0c9fc338e6e8db8a24138a8e58c9164cb001ab719e59f997e9",
+      "subject": "草地小鹿",
+      "unsplash_id": "photo-1748449128097-216a07fad5e4",
+      "text_locale": "en-US",
+      "visual_review": "passed"
+    },
+    {
+      "file": "assets/examples/sample-18.png",
       "sha256": "5ea0537735f2c2a4c51057fbd75ec30146344392709eedcfcce935fc82889560",
       "width": 1152,
       "height": 1536,
@@ -184,7 +220,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-16.png",
+      "file": "assets/examples/sample-19.png",
       "sha256": "3dedfc62ab5092c96e1894399b0b163f670c7bb4441de45f8f7732766bd71bc2",
       "width": 1152,
       "height": 1536,
@@ -196,7 +232,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-17.png",
+      "file": "assets/examples/sample-20.png",
       "sha256": "f3821a94906646b2eac017a27a0234863252dacfe1431db38a516f746d6bf16c",
       "width": 1152,
       "height": 1536,
@@ -208,7 +244,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-18.png",
+      "file": "assets/examples/sample-21.png",
       "sha256": "8fb7958cd265c7ee3484eb3726aed84d9adae4d41d6bb138ba2765dd2017b5ec",
       "width": 1536,
       "height": 864,
@@ -220,7 +256,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-19.png",
+      "file": "assets/examples/sample-22.png",
       "sha256": "32fa318a6413f2b65b159e2272ef3d5dbe06df1690e571ebcdf61c41fa4a5f9e",
       "width": 1536,
       "height": 864,
@@ -232,7 +268,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-20.png",
+      "file": "assets/examples/sample-23.png",
       "sha256": "1d311fd358b0c261c58120fd0c7bfe45b682dbd0ad7ddef81c491366d2ceff13",
       "width": 1536,
       "height": 864,
@@ -244,7 +280,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-21.png",
+      "file": "assets/examples/sample-24.png",
       "sha256": "d225d50f6bbfc075dd218d9b751be169a5227f510053a7a08b8ed9875086a064",
       "width": 1536,
       "height": 864,
@@ -256,7 +292,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-22.png",
+      "file": "assets/examples/sample-25.png",
       "sha256": "cedabfd2e7b0ace967cb97ff88f1f959745c9f0fb14ee6c355b435998011b442",
       "width": 1536,
       "height": 864,
@@ -268,7 +304,19 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-23.png",
+      "file": "assets/examples/sample-26.png",
+      "sha256": "d6714b7483f8d424abb864e152bdf1c229841763fbd67b6b9c169e62aac42d10",
+      "width": 1536,
+      "height": 864,
+      "mode": "left-right",
+      "source_sha256": "ec5c830b514cdf0c9fc338e6e8db8a24138a8e58c9164cb001ab719e59f997e9",
+      "subject": "独立骏马",
+      "unsplash_id": "photo-1645260836446-280c833e1dea",
+      "text_locale": "en-US",
+      "visual_review": "passed"
+    },
+    {
+      "file": "assets/examples/sample-27.png",
       "sha256": "76ea8f3c4552b3bb3dae5365780724f9df070b97de6bec585b62e9c8f38dbc8c",
       "width": 1536,
       "height": 864,
@@ -280,7 +328,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-24.png",
+      "file": "assets/examples/sample-28.png",
       "sha256": "d6eef71ba1c70e674f9f34c4ccbc4a475d7f46ec23e33150a4fbbab00b879cb2",
       "width": 1536,
       "height": 864,
@@ -292,7 +340,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-25.png",
+      "file": "assets/examples/sample-29.png",
       "sha256": "c86447339c39e017737054d9cbc1a38a853ce47d5560f136057519f380bca81e",
       "width": 1536,
       "height": 864,
@@ -304,7 +352,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-26.png",
+      "file": "assets/examples/sample-30.png",
       "sha256": "4a1065a24c2082676433124752928d173ffe24dab65bbef80cb52b5abe32f8b2",
       "width": 1536,
       "height": 864,
@@ -316,7 +364,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-27.png",
+      "file": "assets/examples/sample-31.png",
       "sha256": "8f0e916cb3d19c7666ae69ba363b0d29143b61fe8d35f2c47cacf4e3f2e372c8",
       "width": 1536,
       "height": 864,
@@ -328,7 +376,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-28.png",
+      "file": "assets/examples/sample-32.png",
       "sha256": "0b8afd1ed7e277efe2371ec4e54600d004f4051e71bfffcd8ca0a3d556049acd",
       "width": 1536,
       "height": 864,
@@ -340,7 +388,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-29.png",
+      "file": "assets/examples/sample-33.png",
       "sha256": "8254717e0d702eef6a569a01ad497ff8da7ca4c82c7f0097886b2fcae589dd9e",
       "width": 1536,
       "height": 864,
@@ -352,7 +400,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-30.png",
+      "file": "assets/examples/sample-34.png",
       "sha256": "dd90a7f7f2377dbaac947b4443ce7fa19369172f253bf326fe80061d8d250655",
       "width": 1536,
       "height": 864,
@@ -364,7 +412,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-31.png",
+      "file": "assets/examples/sample-35.png",
       "sha256": "0f27cd603ffe765d36820d7c6c60e654e9755d22872ea0d95ce1ee9c77975eab",
       "width": 1536,
       "height": 864,
@@ -376,7 +424,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-32.png",
+      "file": "assets/examples/sample-36.png",
       "sha256": "906d1058404500cf72177a37f3742040cb4d43b1c2da8986cc3420d0ec2bd8f9",
       "width": 1536,
       "height": 864,
@@ -388,7 +436,7 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-33.png",
+      "file": "assets/examples/sample-37.png",
       "sha256": "ab2aa0c5b5a579e3ab47d1a2d502abbe1278fa9c9fdf0531282bce1c7e5d53b1",
       "width": 1536,
       "height": 864,
@@ -400,7 +448,31 @@
       "visual_review": "passed"
     },
     {
-      "file": "assets/examples/sample-34.png",
+      "file": "assets/examples/sample-38.png",
+      "sha256": "b5a914f4343637c6544a321ea1c4c16a7d84df485d28ae4b987b4003c4b40cc8",
+      "width": 1536,
+      "height": 864,
+      "mode": "left-right",
+      "source_sha256": "ec5c830b514cdf0c9fc338e6e8db8a24138a8e58c9164cb001ab719e59f997e9",
+      "subject": "盆栽仙人掌",
+      "unsplash_id": "photo-1668975937560-ba3b1a4ac175",
+      "text_locale": "ko-KR",
+      "visual_review": "passed"
+    },
+    {
+      "file": "assets/examples/sample-39.png",
+      "sha256": "0d5f9b4efa0c90e2ecf308947d006756c16d05398691520d597a65acd9350f96",
+      "width": 1536,
+      "height": 864,
+      "mode": "left-right",
+      "source_sha256": "ec5c830b514cdf0c9fc338e6e8db8a24138a8e58c9164cb001ab719e59f997e9",
+      "subject": "海岸灯塔",
+      "unsplash_id": "photo-1649771655712-4c85112da841",
+      "text_locale": "ar",
+      "visual_review": "passed"
+    },
+    {
+      "file": "assets/examples/sample-40.png",
       "sha256": "075208357cad0c9e0e4197146890663405e7929ef67a6b57c071e9e228d9e04b",
       "width": 1536,
       "height": 864,

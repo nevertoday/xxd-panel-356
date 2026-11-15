@@ -85,35 +85,40 @@ npx skills add https://github.com/nevertoday/xxd-panel-356 --skill xxd-panel-356
 </table>
 
 <details>
-<summary>عرض 13 أخرى</summary>
+<summary>عرض 16 أخرى</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 356 · 05 · ضفدع على ورقة زنبق"><br><sub>05 · ضفدع على ورقة زنبق</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 356 · 06 · قطة برتقالية نائمة"><br><sub>06 · قطة برتقالية نائمة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 356 · 05 · منطاد هواء ساخن"><br><sub>05 · منطاد هواء ساخن</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 356 · 06 · ضفدع على ورقة زنبق"><br><sub>06 · ضفدع على ورقة زنبق</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 356 · 07 · سلحفاة الشاطئ"><br><sub>07 · سلحفاة الشاطئ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 356 · 08 · قيلولة على العشب"><br><sub>08 · قيلولة على العشب</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 356 · 07 · قطة برتقالية نائمة"><br><sub>07 · قطة برتقالية نائمة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 356 · 08 · سلحفاة الشاطئ"><br><sub>08 · سلحفاة الشاطئ</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 356 · 09 · كاياك على البحيرة"><br><sub>09 · كاياك على البحيرة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 356 · 10 · غلاية نحاسية"><br><sub>10 · غلاية نحاسية</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 356 · 09 · قيلولة على العشب"><br><sub>09 · قيلولة على العشب</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 356 · 10 · كاياك على البحيرة"><br><sub>10 · كاياك على البحيرة</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 356 · 11 · دراجة قديمة"><br><sub>11 · دراجة قديمة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 356 · 12 · قارب شراعي أبيض"><br><sub>12 · قارب شراعي أبيض</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 356 · 11 · غلاية نحاسية"><br><sub>11 · غلاية نحاسية</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 356 · 12 · دراجة قديمة"><br><sub>12 · دراجة قديمة</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 356 · 13 · يقطين في الحقل"><br><sub>13 · يقطين في الحقل</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 356 · 14 · حمار في البرية"><br><sub>14 · حمار في البرية</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 356 · 13 · قارب شراعي أبيض"><br><sub>13 · قارب شراعي أبيض</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 356 · 14 · تفاحة صغيرة"><br><sub>14 · تفاحة صغيرة</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 356 · 15 · شجرة وحيدة في العراء"><br><sub>15 · شجرة وحيدة في العراء</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 356 · 16 · خيمة قماشية"><br><sub>16 · خيمة قماشية</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 356 · 15 · يقطين في الحقل"><br><sub>15 · يقطين في الحقل</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 356 · 16 · حمار في البرية"><br><sub>16 · حمار في البرية</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 356 · 17 · طاحونة المزرعة"><br><sub>17 · طاحونة المزرعة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 356 · 17 · غزال صغير في المرج"><br><sub>17 · غزال صغير في المرج</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 356 · 18 · شجرة وحيدة في العراء"><br><sub>18 · شجرة وحيدة في العراء</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 356 · 19 · خيمة قماشية"><br><sub>19 · خيمة قماشية</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 356 · 20 · طاحونة المزرعة"><br><sub>20 · طاحونة المزرعة</sub></td>
   </tr>
 </table>
 
@@ -123,45 +128,50 @@ npx skills add https://github.com/nevertoday/xxd-panel-356 --skill xxd-panel-356
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 356 · 18 · طفل بمعطف مطر"><br><sub>18 · طفل بمعطف مطر</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 356 · 19 · مزارع في الحقل"><br><sub>19 · مزارع في الحقل</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 356 · 21 · طفل بمعطف مطر"><br><sub>21 · طفل بمعطف مطر</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 356 · 22 · مزارع في الحقل"><br><sub>22 · مزارع في الحقل</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 356 · 20 · متنزّه من الخلف"><br><sub>20 · متنزّه من الخلف</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 356 · 21 · بطة بيضاء على العشب"><br><sub>21 · بطة بيضاء على العشب</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 356 · 23 · متنزّه من الخلف"><br><sub>23 · متنزّه من الخلف</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 356 · 24 · بطة بيضاء على العشب"><br><sub>24 · بطة بيضاء على العشب</sub></td>
   </tr>
 </table>
 
 <details>
-<summary>عرض 13 أخرى</summary>
+<summary>عرض 16 أخرى</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 356 · 22 · شخص يسقي الأزهار"><br><sub>22 · شخص يسقي الأزهار</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 356 · 23 · بطريق واقف"><br><sub>23 · بطريق واقف</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 356 · 25 · شخص يسقي الأزهار"><br><sub>25 · شخص يسقي الأزهار</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 356 · 26 · حصان يقف وحده"><br><sub>26 · حصان يقف وحده</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 356 · 24 · زرافة"><br><sub>24 · زرافة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 356 · 25 · بومة على غصن"><br><sub>25 · بومة على غصن</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 356 · 27 · بطريق واقف"><br><sub>27 · بطريق واقف</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 356 · 28 · زرافة"><br><sub>28 · زرافة</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 356 · 26 · أرنب أسود"><br><sub>26 · أرنب أسود</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 356 · 27 · سرقاط واقف"><br><sub>27 · سرقاط واقف</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 356 · 29 · بومة على غصن"><br><sub>29 · بومة على غصن</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 356 · 30 · أرنب أسود"><br><sub>30 · أرنب أسود</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 356 · 28 · كوالا على شجرة"><br><sub>28 · كوالا على شجرة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 356 · 29 · ببغاء جاثم"><br><sub>29 · ببغاء جاثم</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 356 · 31 · سرقاط واقف"><br><sub>31 · سرقاط واقف</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 356 · 32 · كوالا على شجرة"><br><sub>32 · كوالا على شجرة</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 356 · 30 · عباد شمس واحد"><br><sub>30 · عباد شمس واحد</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 356 · 31 · نخلة وحيدة"><br><sub>31 · نخلة وحيدة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 356 · 33 · ببغاء جاثم"><br><sub>33 · ببغاء جاثم</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 356 · 34 · عباد شمس واحد"><br><sub>34 · عباد شمس واحد</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 356 · 32 · أناناس كامل"><br><sub>32 · أناناس كامل</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 356 · 33 · مثلجات سنداي"><br><sub>33 · مثلجات سنداي</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 356 · 35 · نخلة وحيدة"><br><sub>35 · نخلة وحيدة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 356 · 36 · أناناس كامل"><br><sub>36 · أناناس كامل</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 356 · 34 · منارة ساحلية"><br><sub>34 · منارة ساحلية</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 356 · 37 · مثلجات سنداي"><br><sub>37 · مثلجات سنداي</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 356 · 38 · صبار في أصيص"><br><sub>38 · صبار في أصيص</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 356 · 39 · منارة ساحلية"><br><sub>39 · منارة ساحلية</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 356 · 40 · منارة ساحلية"><br><sub>40 · منارة ساحلية</sub></td>
   </tr>
 </table>
 

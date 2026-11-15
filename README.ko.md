@@ -83,35 +83,40 @@ npx skills add https://github.com/nevertoday/xxd-panel-356 --skill xxd-panel-356
 </table>
 
 <details>
-<summary>13장 더 보기</summary>
+<summary>16장 더 보기</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 356 · 05 · 연잎 위의 개구리"><br><sub>05 · 연잎 위의 개구리</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 356 · 06 · 웅크려 자는 치즈 고양이"><br><sub>06 · 웅크려 자는 치즈 고양이</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 356 · 05 · 열기구"><br><sub>05 · 열기구</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 356 · 06 · 연잎 위의 개구리"><br><sub>06 · 연잎 위의 개구리</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 356 · 07 · 해변의 거북"><br><sub>07 · 해변의 거북</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 356 · 08 · 풀밭 낮잠"><br><sub>08 · 풀밭 낮잠</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 356 · 07 · 웅크려 자는 치즈 고양이"><br><sub>07 · 웅크려 자는 치즈 고양이</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 356 · 08 · 해변의 거북"><br><sub>08 · 해변의 거북</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 356 · 09 · 호수의 카약"><br><sub>09 · 호수의 카약</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 356 · 10 · 구리 주전자"><br><sub>10 · 구리 주전자</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 356 · 09 · 풀밭 낮잠"><br><sub>09 · 풀밭 낮잠</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 356 · 10 · 호수의 카약"><br><sub>10 · 호수의 카약</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 356 · 11 · 낡은 자전거"><br><sub>11 · 낡은 자전거</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 356 · 12 · 흰 돛단배"><br><sub>12 · 흰 돛단배</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 356 · 11 · 구리 주전자"><br><sub>11 · 구리 주전자</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 356 · 12 · 낡은 자전거"><br><sub>12 · 낡은 자전거</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 356 · 13 · 밭의 호박"><br><sub>13 · 밭의 호박</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 356 · 14 · 황야의 당나귀"><br><sub>14 · 황야의 당나귀</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 356 · 13 · 흰 돛단배"><br><sub>13 · 흰 돛단배</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 356 · 14 · 작은 사과"><br><sub>14 · 작은 사과</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 356 · 15 · 들판의 외로운 나무"><br><sub>15 · 들판의 외로운 나무</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 356 · 16 · 캔버스 텐트"><br><sub>16 · 캔버스 텐트</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 356 · 15 · 밭의 호박"><br><sub>15 · 밭의 호박</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 356 · 16 · 황야의 당나귀"><br><sub>16 · 황야의 당나귀</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 356 · 17 · 농장 풍차"><br><sub>17 · 농장 풍차</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 356 · 17 · 풀밭의 아기 사슴"><br><sub>17 · 풀밭의 아기 사슴</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 356 · 18 · 들판의 외로운 나무"><br><sub>18 · 들판의 외로운 나무</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 356 · 19 · 캔버스 텐트"><br><sub>19 · 캔버스 텐트</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 356 · 20 · 농장 풍차"><br><sub>20 · 농장 풍차</sub></td>
   </tr>
 </table>
 
@@ -121,45 +126,50 @@ npx skills add https://github.com/nevertoday/xxd-panel-356 --skill xxd-panel-356
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 356 · 18 · 우비 입은 아이"><br><sub>18 · 우비 입은 아이</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 356 · 19 · 밭의 농부"><br><sub>19 · 밭의 농부</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 356 · 21 · 우비 입은 아이"><br><sub>21 · 우비 입은 아이</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 356 · 22 · 밭의 농부"><br><sub>22 · 밭의 농부</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 356 · 20 · 뒷모습 등산객"><br><sub>20 · 뒷모습 등산객</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 356 · 21 · 풀밭의 흰 오리"><br><sub>21 · 풀밭의 흰 오리</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 356 · 23 · 뒷모습 등산객"><br><sub>23 · 뒷모습 등산객</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 356 · 24 · 풀밭의 흰 오리"><br><sub>24 · 풀밭의 흰 오리</sub></td>
   </tr>
 </table>
 
 <details>
-<summary>13장 더 보기</summary>
+<summary>16장 더 보기</summary>
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 356 · 22 · 꽃에 물 주는 사람"><br><sub>22 · 꽃에 물 주는 사람</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 356 · 23 · 서 있는 펭귄"><br><sub>23 · 서 있는 펭귄</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 356 · 25 · 꽃에 물 주는 사람"><br><sub>25 · 꽃에 물 주는 사람</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 356 · 26 · 홀로 선 말"><br><sub>26 · 홀로 선 말</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 356 · 24 · 기린"><br><sub>24 · 기린</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 356 · 25 · 나뭇가지의 올빼미"><br><sub>25 · 나뭇가지의 올빼미</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 356 · 27 · 서 있는 펭귄"><br><sub>27 · 서 있는 펭귄</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 356 · 28 · 기린"><br><sub>28 · 기린</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 356 · 26 · 검은 토끼"><br><sub>26 · 검은 토끼</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 356 · 27 · 서 있는 미어캣"><br><sub>27 · 서 있는 미어캣</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 356 · 29 · 나뭇가지의 올빼미"><br><sub>29 · 나뭇가지의 올빼미</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 356 · 30 · 검은 토끼"><br><sub>30 · 검은 토끼</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 356 · 28 · 나무 위의 코알라"><br><sub>28 · 나무 위의 코알라</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 356 · 29 · 앉은 앵무새"><br><sub>29 · 앉은 앵무새</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 356 · 31 · 서 있는 미어캣"><br><sub>31 · 서 있는 미어캣</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 356 · 32 · 나무 위의 코알라"><br><sub>32 · 나무 위의 코알라</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 356 · 30 · 해바라기 한 송이"><br><sub>30 · 해바라기 한 송이</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 356 · 31 · 홀로 선 야자수"><br><sub>31 · 홀로 선 야자수</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 356 · 33 · 앉은 앵무새"><br><sub>33 · 앉은 앵무새</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 356 · 34 · 해바라기 한 송이"><br><sub>34 · 해바라기 한 송이</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 356 · 32 · 통째 파인애플"><br><sub>32 · 통째 파인애플</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 356 · 33 · 아이스크림 선디"><br><sub>33 · 아이스크림 선디</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 356 · 35 · 홀로 선 야자수"><br><sub>35 · 홀로 선 야자수</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 356 · 36 · 통째 파인애플"><br><sub>36 · 통째 파인애플</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 356 · 34 · 바닷가 등대"><br><sub>34 · 바닷가 등대</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 356 · 37 · 아이스크림 선디"><br><sub>37 · 아이스크림 선디</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 356 · 38 · 화분 선인장"><br><sub>38 · 화분 선인장</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 356 · 39 · 해안 등대"><br><sub>39 · 해안 등대</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 356 · 40 · 바닷가 등대"><br><sub>40 · 바닷가 등대</sub></td>
   </tr>
 </table>
 
