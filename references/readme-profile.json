@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 356｜Giant Face Peek: keeps the photo and rebuilds its most recognisable subject as a giant soft-edged colour mass peeking over the horizon — only the crown and the upper face or upper body showing above distant mountains, the body hidden behind the line, eyes as dark ovals in white circles, no contour lines, colour dissolving where shapes meet as if through thin mist, a few rice-grain people busy on a wide empty plane, one hue family from the photo with the face as the single opposite warm or cool colour, and one short bold white sans-serif line of the giant's quiet, slightly questioning thought set above the mountains. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-356 or asks for a giant face peeking over the horizon, a soft-edged flat-colour poster or a misty horizon illustration from a photo.",
-  "short_description": "巨脸偷看：把照片主体放大成从地平线后探出上半张脸的柔边巨物，前景只留米粒小人",
+  "short_description": "山脊后的巨影·柔边平涂·独立动画剧照：把照片主体放大成从地平线后探出上半张脸的柔边巨物，前景只留米粒小人",
   "zh-CN": {
-    "name": "巨脸偷看",
+    "name": "山脊后的巨影·柔边平涂·独立动画剧照",
+    "old_name": "巨脸偷看",
+    "open": "山脊后冒出一颗比山还大的脑袋，米粒小人在地上各忙各的。再小的家伙到这儿都成了巨物。",
+    "points": [
+      {
+        "title": "脖子一藏，脸比太阳还大",
+        "text": "夕阳白天鹅那张，原照里那点橙嘴小得不起眼。画里省了长脖子和湖水，白脑袋撑得比太阳还大。那块橙嘴胀在正中，把圆脸衬得又呆又憨。修长水鸟成了巨物，庞大却不吓人，反倒好笑。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "气球长出眼睛，成了活物",
+        "text": "湖边热气球那张，彩条边缘晕成柔雾，没有硬轮廓线。气球伏在青绿山脊后，贴着山脊露出一对白圈黑眼珠。它像躲在山后偷看，又大又害羞。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "提示词里的「柔边色块」，管的是色块交界处。内部涂匀，只在边缘化开。搭着无轮廓线用，前景再撒米粒小人，体量差就出来了。",
+    "trick_prompt": "主体放大藏在远山后，只露半个头和眼睛；无轮廓柔边色块平涂，边缘自然化开；前景空地撒米粒小人，顶部加白色粗短句。",
+    "when": "拍单只动物或独立物件的照片，比如草坡白羊、荷叶青蛙或热气球。背景乱、主体小也能救。",
     "tagline": "把照片主体放大成地平线后探出的巨脸，前景只留几个米粒小人。",
     "look": "照片里最认得出的主体被放大到盖过远山，只从地平线后露出头顶和上半张脸或上半身，身体藏在后面；人物、动物、建筑和器物收成几块圆润的大形，眼睛是白圈里的深色椭圆，神情说不清是好奇还是担心，所有形都没有轮廓线，颜色只在相接处慢慢化开，块面内部均匀，像隔着薄雾。画面由横向色带铺满：上面窄窄一条天空，接着远山剪影，下面大半是空空的平面，露出的部分在中上方，头顶留一点空，平面上散落几个米粒大小的人，各自做事，没注意到背后的注视。配色只留一种从照片里提出的色相，从最浅的平面到最深的远山拉开明度，脸是唯一一块冷暖相反的柔和颜色，天空用更亮的同侧颜色呼应。远山上方有一句很小的粗白无衬线字，两端对齐、词间空当不等，字色取画面最浅的光色，语气安静并带一点疑问，像巨物此刻的一句心声，不写出画里东西的名字。",
     "traits": [

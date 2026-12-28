@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 356"
-  short_description: "巨脸偷看：把照片主体放大成从地平线后探出上半张脸的柔边巨物，前景只留米粒小人"
+  short_description: "山脊后的巨影·柔边平涂·独立动画剧照：把照片主体放大成从地平线后探出上半张脸的柔边巨物，前景只留米粒小人"
   default_prompt: "Use $xxd-panel-356 to turn my photo into Giant Face Peek artwork."
